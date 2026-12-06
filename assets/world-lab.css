@@ -42,6 +42,7 @@
 .wl-page .wl-name { font-size: clamp(3rem,4.8vw,4.1rem); }
 .wl-preview { position: relative; margin: 0; }
 .wl-preview-media { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; background: black; }
+.wl-preview video.wl-preview-media { aspect-ratio: 8/5; object-fit: contain; }
 .wl-page .wl-preview-title { font-size: 1rem; margin: 0 0 8px; color: var(--wl-ink); }
 .wl-page .wl-status { color: var(--wl-violet); }
 .wl-page .wl-stats { grid-template-columns: repeat(6,1fr); }
