@@ -248,3 +248,17 @@ html{scroll-padding-top:84px}
   .rack--mats .tile:last-child{grid-column:auto}
   .readout div{grid-template-columns:1fr;gap:2px}
 }
+
+/* Physics Lab world previews and live output demonstration. */
+.world-preview-heading { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+.world-preview-heading .rack-title { flex: 1; margin: 0; }
+#world-preview-toggle {
+  border: 1px solid rgba(40,169,255,.4); border-radius: 8px; padding: 5px 10px;
+  background: var(--glass); color: var(--text); font: inherit; font-size: .875rem; cursor: pointer;
+}
+#world-preview-toggle:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.world-preview, .live-output-capture { display: block; width: 100%; height: auto; background: #05070b; }
+.world-preview { aspect-ratio: 16 / 9; border-radius: 8px; margin-bottom: 12px; }
+.live-output-capture { border-radius: 12px; margin-bottom: 16px; }
+.glass--live-output { border-color: rgba(40,169,255,.35); }
+.glass--live-output .output-platforms { color: var(--text); font-weight: 600; }
