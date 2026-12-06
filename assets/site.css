@@ -25,7 +25,18 @@
 .site-header .nav-toggle[aria-expanded="true"] .bars:before{top:0;transform:rotate(45deg)}
 .site-header .nav-toggle[aria-expanded="true"] .bars:after{top:0;transform:rotate(-45deg)}
 
-@media(max-width:1000px){
+/* Seven tabs: tighten the row on mid-width desktops so it fits before the toggle menu takes over at 1100px */
+@media(min-width:1101px) and (max-width:1300px){
+  .site-header{padding:12px 16px}
+  .site-header .site-nav{gap:16px}
+  .site-header .brand{gap:10px}
+  .site-header .brand-word{font-size:.9rem;letter-spacing:.2em}
+  .site-header .site-menu{gap:4px 14px}
+  .site-header .site-menu a{font-size:.88rem}
+  .site-header .site-menu a.nav-cymatik{font-size:.76rem;letter-spacing:.07em}
+  .site-header .site-menu a.nav-cymatik:before{margin-right:6px}
+}
+@media(max-width:1100px){
   .site-header{padding:10px 16px}
   .site-header .brand-mark{height:38px}
   .site-header .brand-word{font-size:.84rem;letter-spacing:.24em}
