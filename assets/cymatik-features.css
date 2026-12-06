@@ -171,6 +171,14 @@ html{scroll-padding-top:84px}
 .step h3{margin:0 0 6px;font-size:1.06rem;line-height:1.25}
 .step p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.5}
 .formats{display:grid;grid-template-columns:1fr;gap:14px;margin-bottom:20px}
+.renderlab-specs{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:center}
+.renderlab-example{margin:0;min-width:0;scroll-margin-top:6rem;border:1px solid rgba(166,119,255,.32);border-radius:16px;overflow:hidden;background:#09090f}
+.renderlab-example video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#05070b}
+.renderlab-example figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;padding:12px 16px;font-size:.875rem}
+.renderlab-example figcaption span{color:var(--muted)}
+.tier--demos a{text-decoration:underline;text-underline-offset:.2em}
+.tier--demos a:hover,.tier--demos a:focus-visible{color:#d7bfff}
+@media(max-width:820px){.renderlab-specs{grid-template-columns:1fr}}
 .formats-shapes{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:16px 44px;padding:22px 20px 18px;border:1px solid rgba(166,119,255,.3);border-radius:16px;background:rgba(0,0,0,.28)}
 .shape{display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--muted);font-size:.78rem;font-weight:800;letter-spacing:.1em}
 .shape i{display:block;height:72px;aspect-ratio:var(--r);border:1.5px solid #b58cff;border-radius:6px;background:linear-gradient(160deg,rgba(166,119,255,.3),rgba(40,169,255,.08))}
