@@ -1,5 +1,5 @@
 (() => {
-  const video = document.querySelector('.wl-cloak video');
+  const video = document.querySelector('.wl-preview video');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   function showPoster() {
