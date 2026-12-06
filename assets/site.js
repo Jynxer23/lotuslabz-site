@@ -17,7 +17,7 @@
     document.addEventListener("click",function(e){
       if(menu.classList.contains("is-open")&&!menu.contains(e.target)&&!btn.contains(e.target))set(false);
     });
-    window.addEventListener("resize",function(){if(window.innerWidth>1000)set(false);});
+    window.addEventListener("resize",function(){if(window.innerWidth>1100)set(false);});
   }
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
 })();
